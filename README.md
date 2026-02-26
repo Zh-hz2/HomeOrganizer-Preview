@@ -63,4 +63,4 @@ While the high-level system design is public, the core implementation logic and 
 
 ---
 
-Copyright (c) 2026 [您的名字/ID]. All rights reserved.
+Copyright (c) 2026 Zh-hz2. All rights reserved.
